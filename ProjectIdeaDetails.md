@@ -11,6 +11,7 @@
 > manage, and respond to these submissions through a dedicated administrative dashboard. The 
 > system promotes participatory governance by allowing residents to actively contribute to their 
 > communities while maintaining transparency and inclusiveness.
+
 ### 2. Objectives
 > - To provide a user-friendly and accessible platform where citizens can submit complaints or 
 > improvement suggestions about communal areas.
@@ -28,13 +29,15 @@
 > - Notification system to inform users about status changes.
 > - Accessibility options (high contrast mode, large text, multilingual interface, translations for 
 > submission details).
-4. Technologies (Possible candidates)
-• Frontend: React.js (responsive and accessible web interface)
-• Backend: Python flask or fast API
-• Database: PostgreSQL or MySQL
-• Deployment: AWS 
-5. Expected Outcome
-• A functional prototype of Civic Connect that allows:
-o Citizens to easily report and track community issues.
-o Local administrators to manage, comment on, and resolve submissions.
-o A transparent overview of community engagement and resolution rates.
+
+### 4. Technologies (Possible candidates)
+> - Frontend: React.js (responsive and accessible web interface)
+> - Backend: Python flask or fast API
+> - Database: PostgreSQL or MySQL
+> - Deployment: AWS 
+
+### 5. Expected Outcome
+> - A functional prototype of Civic Connect that allows:
+> - Citizens to easily report and track community issues.
+> - Local administrators to manage, comment on, and resolve submissions.
+> - A transparent overview of community engagement and resolution rates.
