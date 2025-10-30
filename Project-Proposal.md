@@ -78,7 +78,7 @@ ________________________________________
 > * Hosting: Cloud-based (e.g., Render, AWS, or Vercel)
 ________________________________________
 8. Project Impact
-By allowing communities to define and manage their own data structures, ComHub becomes a platform adaptable to any collective — from cooperatives and environmental groups to local disaster teams or hobbyist clubs.
+> By allowing communities to define and manage their own data structures, ComHub becomes a platform adaptable to any collective — from cooperatives and environmental groups to local disaster teams or hobbyist clubs.
 It transforms the web into a participatory, structured knowledge environment that evolves with its users.
 
 
