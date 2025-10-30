@@ -6,9 +6,13 @@ Welcome to the SWE599-Project wiki!
 ## Project Plan
 * [Project Plan](ProjectPlan)
 
+## SRS (Software Requirement Specifications)
+* [SRS](SRS)
+
 ## Designs
 * [UML Diagrams](UMLDiagrams)
 * [MockUp Designs](MockUpDesigns)
+* [Use Case Scenarios](UseCaseScenarios)
 
 
 
