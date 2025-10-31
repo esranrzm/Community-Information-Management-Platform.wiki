@@ -18,4 +18,9 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
+### Main Screen where all communities are listed
+> <img width="1093" height="555" alt="image" src="https://github.com/user-attachments/assets/7c55dccd-0375-42da-a3a7-3c6659c7a9c6" />
+
+### User's communities Screen
+> <img width="1097" height="558" alt="image" src="https://github.com/user-attachments/assets/3f78f89c-8203-46cb-bce5-520e141d645a" />
 
