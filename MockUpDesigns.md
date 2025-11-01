@@ -16,6 +16,13 @@
 > ### Delete account dialog
 > * <img width="650" height="360" alt="image" src="https://github.com/user-attachments/assets/b88ea741-2941-4dc4-a716-89eeaab9798a" />
 
+> Other User Profile
+> * <img width="1251" height="632" alt="image" src="https://github.com/user-attachments/assets/7bb59ccd-005a-40b8-90df-0905449bcab2" />
+
+> All Users Screen
+> * <img width="1250" height="632" alt="image" src="https://github.com/user-attachments/assets/f769138c-1b33-4727-9ede-9a806c30fa6f" />
+
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Main Screen where all communities are listed
@@ -35,6 +42,7 @@
 
 > ### Add multiple select input type to community
 > * <img width="1266" height="476" alt="image" src="https://github.com/user-attachments/assets/fe35cf3e-42e8-45a9-a4a7-5c1f82bd09e6" />
+
 
 
 
