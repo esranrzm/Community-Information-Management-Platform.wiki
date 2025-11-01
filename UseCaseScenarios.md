@@ -1112,23 +1112,9 @@ style='font-size:12.0pt;font-family:"Times New Roman",serif;mso-fareast-font-fam
 A new community called <b>“New School Project – Van Erciş”</b> is visible to
 all users.<o:p></o:p></span></p>
 
-<p class=MsoNormal><br style='mso-special-character:line-break'>
-<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
-<![endif]><o:p></o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+<p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+line-height:normal'><span style='font-size:12.0pt;font-family:"Times New Roman",serif;
+mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></p>
 
 <h3><span style='font-family:"Segoe UI Emoji",sans-serif;mso-bidi-font-family:
 "Segoe UI Emoji"'>&#128172;</span> Use Case 4: <strong data-start=3571
