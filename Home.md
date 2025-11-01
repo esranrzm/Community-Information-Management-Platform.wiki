@@ -7,6 +7,7 @@ Welcome to the SWE599-Project wiki!
 * [Project Plan](ProjectPlan)
 
 ## SRS (Software Requirement Specifications)
+* [SRS Draft](SRSDraft)
 * [SRS](SRS)
 
 ## Designs
