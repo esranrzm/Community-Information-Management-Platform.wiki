@@ -24,3 +24,17 @@
 ### User's communities Screen
 > <img width="1097" height="558" alt="image" src="https://github.com/user-attachments/assets/3f78f89c-8203-46cb-bce5-520e141d645a" />
 
+### Create community screen
+> <img width="932" height="476" alt="image" src="https://github.com/user-attachments/assets/5162e8af-9f06-4b31-bbac-85d9c574a553" />
+
+> ### Add dropdown input type to community
+> * <img width="1263" height="481" alt="image" src="https://github.com/user-attachments/assets/0fed1574-59ff-4e15-8a71-b293ffe26e90" />
+
+> ### Add free text input type to community
+> * <img width="935" height="477" alt="image" src="https://github.com/user-attachments/assets/3dd4e708-851d-4614-bdcb-691ab22f7117" />
+
+> ### Add multiple select input type to community
+> * <img width="1266" height="476" alt="image" src="https://github.com/user-attachments/assets/fe35cf3e-42e8-45a9-a4a7-5c1f82bd09e6" />
+
+
+
