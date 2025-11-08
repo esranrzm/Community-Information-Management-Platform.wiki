@@ -43,6 +43,11 @@
 > ### Add multiple select input type to community
 > * <img width="1266" height="476" alt="image" src="https://github.com/user-attachments/assets/fe35cf3e-42e8-45a9-a4a7-5c1f82bd09e6" />
 
+### Community Details with Inputs
+> * 
+<img width="1097" height="596" alt="image" src="https://github.com/user-attachments/assets/8c66e16b-e02e-4131-ad24-f2e6edf63fe8" />
+
+
 
 
 
