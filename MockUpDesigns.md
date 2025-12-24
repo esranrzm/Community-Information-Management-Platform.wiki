@@ -47,6 +47,11 @@
 > * 
 <img width="1097" height="596" alt="image" src="https://github.com/user-attachments/assets/8c66e16b-e02e-4131-ad24-f2e6edf63fe8" />
 
+##### Updated Mocks
+<img width="1074" height="499" alt="image" src="https://github.com/user-attachments/assets/d4b493e1-9ff6-4b65-90c5-c737fa3a9a75" />
+<img width="1074" height="499" alt="image" src="https://github.com/user-attachments/assets/5c5bdb8b-6d1e-4fee-837e-087aeca3c151" />
+
+
 ### Create Community Screen
 <img width="898" height="513" alt="image" src="https://github.com/user-attachments/assets/8f6076f4-e100-4f0b-bf2c-ae101d2eafd2" />
 <img width="896" height="696" alt="image" src="https://github.com/user-attachments/assets/4d7045e3-d235-487a-9398-2347a6ea922d" />
