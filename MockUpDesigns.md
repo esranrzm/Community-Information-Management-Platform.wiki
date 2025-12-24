@@ -47,6 +47,19 @@
 > * 
 <img width="1097" height="596" alt="image" src="https://github.com/user-attachments/assets/8c66e16b-e02e-4131-ad24-f2e6edf63fe8" />
 
+### Create Community Screen
+<img width="898" height="513" alt="image" src="https://github.com/user-attachments/assets/8f6076f4-e100-4f0b-bf2c-ae101d2eafd2" />
+<img width="896" height="696" alt="image" src="https://github.com/user-attachments/assets/4d7045e3-d235-487a-9398-2347a6ea922d" />
+<img width="891" height="731" alt="image" src="https://github.com/user-attachments/assets/103b99da-c459-48d5-9617-ea9e246cbbb1" />
+<img width="883" height="539" alt="image" src="https://github.com/user-attachments/assets/5042841f-05cf-41cb-8769-0d7d32deae62" />
+<img width="884" height="571" alt="image" src="https://github.com/user-attachments/assets/e5f8b763-c798-4661-992d-35674f35921e" />
+<img width="767" height="605" alt="image" src="https://github.com/user-attachments/assets/335dd488-279e-42d4-9cd2-b9496e099d45" />
+<img width="887" height="677" alt="image" src="https://github.com/user-attachments/assets/12aac5d8-e3b7-4241-8581-16a5bca53fd4" />
+
+
+
+
+
 
 
 
