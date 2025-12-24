@@ -14,6 +14,7 @@ Welcome to the SWE599-Project wiki!
 * [UML Diagrams](UMLDiagrams)
 * [MockUp Designs](MockUpDesigns)
 * [Use Case Scenarios](UseCaseScenarios)
+* [Use Case Scenario 2](UseCaseScenario2)
 
 
 
