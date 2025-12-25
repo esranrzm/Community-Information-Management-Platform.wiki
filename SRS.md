@@ -109,11 +109,6 @@
 11.	The system shall update the filter button text to "Clear Filter" when filters are active.
 12.	The system shall exclude URL input types from filter options.
 
-💬 DISCUSSION & INTERACTION REQUIREMENTS
-1.	The system shall allow members to comment on contributions.
-2.	The system shall display comments in threaded format.
-3.	The system shall allow users to edit or delete their own comments.
-
 🧠 AI-POWERED FEATURES
 1.	The system shall allow users to generate an AI-based summary of discussions and contributions in a community.
 2.	The system shall send community content to an external AI API and display the returned summary text.
